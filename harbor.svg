@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 206" width="1040" height="206" role="img" aria-label="Gary4j · Frontend and AI">
+<defs>
+ <linearGradient id="sky" x2="1" y2=".15"><stop stop-color="#092139"/><stop offset=".52" stop-color="#164966"/><stop offset="1" stop-color="#6cc3c1"/></linearGradient>
+ <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#207a89"/><stop offset="1" stop-color="#0a334e"/></linearGradient>
+ <clipPath id="frame"><rect width="1040" height="206" rx="17"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <path fill="url(#sky)" d="M0 0H1040V206H0Z"/>
+ <circle cx="856" cy="93" r="55" fill="#ffca88"/>
+ <path fill="#397e8a" d="M470 151L596 104L637 111L684 92L715 100L735 97L789 118L825 120L846 132L929 96L956 98L998 79L1040 86V160Z"/>
+ <path fill="#18516b" d="M435 156L570 128L623 132L662 123L728 140L791 129L865 148L956 115L995 118L1040 103V159Z"/>
+ <path fill="url(#sea)" d="M0 169Q370 142 602 149H1040V206H0Z"/>
+ <path fill="#ffcf93" opacity=".85" d="M813 151H898L862 155L886 157L827 160L845 162L817 165L879 167L842 169L873 173L837 175L860 177L850 181L830 182L849 186L878 183L863 179L890 176L866 171L900 166L854 162L906 157Z"/>
+ <path fill="#fff8e3" d="M733 63L730 160H683Q716 125 733 63M739 92L740 160H774Z"/>
+ <path fill="#092139" d="M672 164H785L767 174H690Z"/>
+ <path fill="#ff906a" d="M735 61V78L704 71Z"/>
+ <path fill="#c5ffeb" opacity=".5" d="M548 162h113l-38 2zm76 17h128l-78 2zm315-21h90l-54 2zm-63 34h126l-94 2zm-202-3h62l-25 2z"/>
+ <path stroke="#e0fff5" fill="none" stroke-linecap="round" stroke-width="2.6" d="M583 59q10 -3 18 5q3 -10 17 -13m15 -12q7 -2 12 4q5 -8 12 -8m285 22q9 -4 15 3q2 -7 12 -9"/>
+ <text x="54" y="101" fill="#f6fbfa" font-family="Helvetica Neue,Arial,sans-serif" font-weight="700" font-size="76" letter-spacing="-3">Gary4j<tspan fill="#ffbc87">.</tspan></text>
+ <text x="59" y="140" fill="#b4eadf" font-family="monospace" font-size="19" letter-spacing="3">FRONTEND / AI / OPEN SOURCE</text>
+</g></svg>
